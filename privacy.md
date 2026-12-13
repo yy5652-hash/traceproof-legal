@@ -19,7 +19,8 @@ We do not sell data, show ads, or copy your data to systems outside Atlassian. T
 ## Retention and deletion
 - **While installed:** data stays in your site's Forge storage.
 - **Uninstalling:** removes the app's stored data in line with Atlassian's Forge data retention.
-- **Personal data:** account IDs are handled in line with Atlassian's personal data reporting requirements for apps.
+
+Every week, Traceproof reports indexed account IDs to Atlassian and checks for closed accounts. For closed accounts, it deletes indexed release selections and sealer links and replaces account attribution in editable records with “erased account.” New seals use a pseudonym so they remain verifiable after erasure. Older seals retain identifiers already embedded in their original hashed content.
 
 ## Contact
 yy5652@nyu.edu
